@@ -2,4 +2,4 @@
 |---|---:|---:|---:|---:|
 | linux **wanted** | 6 | 0 | 0 | 6.0 |
 
-Updated 2026-12-28 21:12 UTC. Declare what you can run with `anyp5 caps windows gpu ...`.
+Updated 2026-12-29 03:45 UTC. Declare what you can run with `anyp5 caps windows gpu ...`.
