@@ -22,3 +22,5 @@
 {"at": 1797476044.2627609, "event": "seed-commit", "epoch": 2972, "sha256": "165875dc55b919c7933e037c4682919274bd09de423aadceecdc3fd7e0640cbe"}
 {"at": 1798074166.5909903, "event": "seed-reveal", "epoch": 2968, "seed": "edc17db9c4ebe0750315931eabe1e0fe18431fdb6366dd6471ae57838f2fd4ea"}
 {"at": 1798074166.5909903, "event": "seed-commit", "epoch": 2973, "sha256": "7f5514d8a1ad376dae1350dfc55a48a710b5b5b7649c4e10947995e65d300690"}
+{"at": 1798682317.7530787, "event": "seed-commit", "epoch": 2974, "sha256": "cb20ea76a8cbaac265ad1cbdc6016fe237a17b58de3087c6c286454adc955c06"}
+{"at": 1798682317.7530787, "event": "seed-reveal", "epoch": 2969, "seed": "3a75079233605ac278813285b0c6dee16d12c97a225f3dfa51c5a2b13545cf3a"}
